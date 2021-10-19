@@ -1,10 +1,10 @@
 # General
 
 ### API
-An application programming interface defines the interactions between multiple software intermediaries. They are what Shadowfax components publicly expose for the other components to use.
+An application programming interface defines the interactions between multiple software intermediaries. They are what CMSIS-Pack components publicly expose for the other components or modules to use.
 
 ### API extension
-A set of methods and types exposed by a Shadowfax Component expanding the capabilities of another Shadowfax component.
+A set of methods and types exposed by a CMSIS-Pack Component expanding the capabilities of another CMSIS-Pack component.
 
 ### Baremetal application
 Bare metal refers to a computer executing instructions directly on logic hardware without an intervening operating system. On Cortex-M target this is generally understood as an application running in a single thread without task-scheduling. A bare-metal application may still use interrupts.
@@ -69,7 +69,7 @@ A location within an Application Developer's development environment where Packs
     
 ### Peripheral driver / Hardware Abstraction Layer (HAL)
 A piece of software interacting with some piece of hardware either as an internal peripheral through the memory bus or as an external peripheral through an ADC input, a SPI bus, or an I²C bus.
-    In the context of Shadowfax, Peripheral driver and HAL driver are synonyms.
+    In the context of Open-CMSIS-Pack, Peripheral driver and HAL driver are synonyms.
     Examples include:
         The software driving a CRC hardware acceleration
         The software driving a sensor, for example an accelerometer
